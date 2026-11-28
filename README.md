@@ -3,7 +3,7 @@
 
 Night-time fog detection at Turkish airports from Meteosat (MSG/SEVIRI) satellite data and ERA5-Land weather data, using airport METAR reports as ground truth.
 
-The project covers the whole chain: building an ML-ready dataset from three open data sources, comparing a physical threshold method with four ML models, testing on an airport and years the models never saw, and packaging the best model as a prediction tool in Docker.
+The project covers the whole chain: building an ML-ready dataset from three open data sources, comparing a physical threshold method with four ML models, testing on later years at Ankara (and, in an earlier experiment, on an airport the models never saw), and packaging the best model as a prediction tool in Docker.
 
 ## Main result
 
